@@ -1,5 +1,7 @@
 > **本仓库为 fork**：上游是 [lingyicute/YiMines](https://gitlab.com/lingyicute/YiMines)（GitLab）。这里只为个人站点使用而做的分叉，原作者署名与 LICENSE 原样保留，游戏逻辑改动都会注明。
 
+> **许可证：AGPL-3.0**（许可证全文见 [LICENSE](LICENSE)，未作任何删改）。按 AGPL-3.0 第 13 条，任何通过网络向用户提供本程序的部署（例如把 `index.html` 挂到站点目录），都必须在页面上提供获取对应完整源码的入口；本仓库就是该源码，部署页面会放一个指向本仓库的链接。修改版还会在页面和提交说明里标注改了什么。
+
 <br>
 <br>
 <br>
